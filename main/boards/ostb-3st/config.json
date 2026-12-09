@@ -5,7 +5,6 @@
         {
             "name": "ostb-3st",
             "sdkconfig_append": [
-                "CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y",
                 "CONFIG_ESPTOOLPY_FLASHMODE_QIO=y"
             ]
         }
